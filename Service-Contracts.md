@@ -42,10 +42,8 @@ const dataReceived = {
    Status_name: failed,
    Content: {
                 error_message: "Please log in"
-      
             }
 
 }
-
 
 # Liked Properties

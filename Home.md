@@ -14,7 +14,7 @@ EstateMatch only have one type of user, potential property buyer. The potential 
 ### Potential Property Buyer
 - As a user, I want to be able to swipe through real estate listings presented in a Tinder-like interface or a Tile-like interface, so that allowing me to quickly review and either like or dislike properties based on my impression 
 
-As a user, I want to be able to create a user profile and be able to use the application, so that I am able to find real estate I am interested in. 
+- As a user, I want to be able to create a user profile and be able to use the application, so that I am able to find real estate I am interested in. 
 
 - As a user, I want to receive personalised recommendations based on my preferences, so that the app can learn and improve its matching algorithms over time showing me more relevant listings
 

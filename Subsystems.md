@@ -15,8 +15,3 @@ The following subsystems were identified for the EstateMatch Application.
 
 ### Data Processing
 - Sort scraped properties based on user preferences (AI)
-
-### Data Storing
-- Store liked and disliked properties
-- Store user information
-- Store user preferences

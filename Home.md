@@ -5,7 +5,7 @@ EstateMatch is a mobile application that uses a web-scraper to find Real Estate,
 EstateMatch only have one type of user, potential property buyer. The potential property buyer is the user of the system.
 
 # User Stories
-#### Potential Property Buyer
+### Potential Property Buyer
 - As a user, I want EstateMatch to scrape multiple property websites for listing so that I can access a wider range of real estate options and increase my chances of finding my ideal property 
 
 - As a user, I want to be able to create a profile and specify my preferences for real estate, such as location, price range, and property type, so that the app can match me with relevant listing 

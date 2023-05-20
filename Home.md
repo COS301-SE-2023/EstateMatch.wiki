@@ -10,7 +10,7 @@ Using AI techniques and algorithms, the properties gathered will be sorted based
 - Build a responsive API
 - Store the information about properties users like and dislike to build AI models that will recommend properties to the user based on their preferences.
 
-TeamBlue will develop the system using Ionic with Angular for the frontend application and NestJS as the API and backend. The database that will be used is MongoDB and Tensorflow will be used for the AI models. 
+TeamBlue will develop the system using Ionic with Angular for the frontend application and NestJS as the API and backend. A MongoDB database will be used and Tensorflow will be used for the AI models. 
 
 ### Purpose
 The purpose of this SRS document is to provide a clear and detailed description of the requirements for the EstateMatch application. It outlines the user characteristics/stories, functional and non-functional requirements, service contracts, class diagram, designs, architectural requirements and constraints of the application to ensure a common understanding among all stakeholders. The SRS serves as a foundation for the development team, aiding in the design, implementation, and testing phases of the application development life cycle.

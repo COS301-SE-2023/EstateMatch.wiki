@@ -1,4 +1,5 @@
 # Class Diagram
+![Class Diagram](https://github.com/COS301-SE-2023/EstateMatch/blob/Diagrams/diagrams/class%20diagrams/exports/estate-match-class-diagram.jpg?raw=true)
 
 # Use-case diagrams
 ### User Authentication and Management Subsystem

@@ -1,11 +1,11 @@
-# Authentication and User Management
+#1. Authentication and User Management
 
-# Presentation
+#2. Presentation
 
-# Preferences 
+#3. Preferences 
 
-# Property Data
-## Scrape Properties
+#4. Property Data
+##4.1 Scrape Properties
 ### Parameters
 - The URL of the website that will be scraped
 
@@ -31,7 +31,7 @@
 ### Postcondition
 - The user will receive an appropriate message to inform them that the process is done
 
-## Store Properties
+##4.2 Store Properties
 ### Parameters
 
 ### Precondition
@@ -45,7 +45,7 @@
 ### Postcondition
 
 
-## Retrieve Properties
+##4.3 Retrieve Properties
 ### Parameters
 
 ### Precondition
@@ -59,5 +59,5 @@
 ### Postcondition
 
 
-# Recommendation
+#5 Recommendation
 

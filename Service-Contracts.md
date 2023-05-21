@@ -87,7 +87,7 @@
 - The database need to contain the property that should be updated.
 
 ### Actors
-- User
+- Webscraper
 
 ### Reason
 - The listed price of a property might change or may not be on the market anymore

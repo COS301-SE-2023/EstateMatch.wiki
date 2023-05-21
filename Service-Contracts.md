@@ -1,11 +1,13 @@
 # 1. Authentication and User Management
-## 1.1 Authentication
+# 1. Authentication and User Management
+## 1.1 Register
+
 ### Parameters
 - User login details
 
 ### Precondition
-- User already created account
-- OR Users first time using the app
+- The user is on the Registration page
+
 
 ### Actors
 - User (Potential Property Buyer)
@@ -14,13 +16,74 @@
 - Users want to keep their information secure
 
 ### Scenario
-- The user log on to the app
-- A request is sent to the API with the users login details
+- The user registers account on the application
+- A request is sent to the API with the users details
 - If the login details are correct the user is authenticated and logged in
 - If not, the user will be informed that login details are incorrect
 
 ### Postcondition
-- The user will be logged in
+- The user will be redirected to the front page of the website, now logged into their account.
+
+##1.2 Login
+
+### Parameters
+- User login details
+
+###Precondition
+- The user has to has an existing account and be logged into that account
+
+### Actors
+- User (Potential Property Buyer)
+
+###Reason
+-The user wants to login into their respective account
+
+###Scenario
+-The user presses the ‘Login’ button.
+-The user enters their details.
+-If the details are correct the user is logged in
+
+###Postcondition
+-The user must be now logged into their account and be redirected to their respective home page.
+
+##1.3 Logout
+
+###Parameters
+- User login details
+
+### Precondition
+-The user must be currently logged into their account.
+
+### Reason
+-The user wants to log out of their account.
+
+###Scenario
+-User presses the logout button
+-User presses button to confirm
+-If the user confirms they are logged out
+
+###Postcondition
+-The user is redirected to the login page.
+
+##1.4Update profile details
+
+### Parameters
+-User login details
+
+### Precondition
+-The user must be logged in
+
+### Reason
+-User wants to change their login details
+
+###Scenario
+-User clicks on change profile details
+-User enters new details
+-User presses button to save the details
+-If the user saves the details and the details are correct the users details are changed and is redirected to the homepage
+
+###Postcondition
+-The users details are changed
 
 # 2. Presentation
 

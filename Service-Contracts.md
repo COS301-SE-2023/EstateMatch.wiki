@@ -33,31 +33,72 @@
 
 ## 4.2 Store Properties
 ### Parameters
+- Address
+- Price
+- Image URL
+- Number of bedrooms
+- Number of bathrooms
+- Number of garages
+- Amenities
 
 ### Precondition
+- A scrape was performed and new properties need to be stored
 
 ### Actors
+- The webscraper
 
 ### Reason
+- Properties that was retrieved by the scraper need to be stored so that the scraper do not have to scrape properties everytime
 
 ### Scenario
+- New properties got scraped
 
 ### Postcondition
+- Property added to the database
 
 
 ## 4.3 Retrieve Properties
 ### Parameters
+- id or address of the property
+- OR a criteria of properties to be retrieved
+- OR none which will return all properties stored
 
 ### Precondition
+- The database need to have stored properties 
 
 ### Actors
+- User
 
 ### Reason
+- Properties need to be displayed to the user either on the home page or when the search for properties
 
 ### Scenario
+- The user logged on to the app and want to look for a property
+- The user searches for a property
 
 ### Postcondition
+- Retrieved properties displayed on the interface
 
+## 4.4 Update Properties
+### Parameters
+- id or address of the property to be updated or deleted
+
+### Precondition
+- The database need to contain the property that should be updated.
+
+### Actors
+- User
+
+### Reason
+- The listed price of a property might change or may not be on the market anymore
+
+### Scenario
+- A scrape was performed and some of the properties in the data base might have changed
+- If the listed price changed, update to new price
+- If property not listed anymore, remove from the database
+
+### Postcondition
+- The property in the database is updated or removed
 
 # 5 Recommendation
 

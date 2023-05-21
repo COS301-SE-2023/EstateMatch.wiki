@@ -25,7 +25,7 @@
 # 2. Presentation
 
 # 3. Preferences 
-## 3.1 Setting Preferences
+## 3.1 Set Preferences
 ### Parameters
 - User's preferences 
 
@@ -36,16 +36,16 @@
 - User (Potential Property Buyer)
 
 ### Reason
-- Users want to adds/update preferences to search the targeted real estate 
+- Users want to add or update preferences to see for the specified real estate 
 
 ### Scenario
-- The user log on to the app
+- The user sets the preferences
 - A request is sent to the API with the users preferences
-- If the preferences returned is valid (there exist real estate for specified preference) then return real estate
+- If the preferences returned is valid (there exist real estate for specified preference) then return the specified real estate
 - If not, the user will be informed that there is no real estate with the specified preferences 
 
 ### Postcondition
-- The user will be able to view  the specified real estate when swiping  
+- The user will be able to view the specified real estate when swiping  
 
 # 4. Property Data
 ## 4.1 Scrape Properties

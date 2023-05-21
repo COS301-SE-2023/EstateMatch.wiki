@@ -69,10 +69,16 @@
 
 # Technology Requirements
 ### Frontend
-* Ionic
+* Ionic with Angular
 
 ### Backend
 * NestJS
 
 ### Database
 * MongoDB
+
+### AI
+* Tensorflow
+
+### Webscraper
+* Scrapy

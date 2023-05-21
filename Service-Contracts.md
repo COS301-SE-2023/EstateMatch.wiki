@@ -29,26 +29,26 @@
 ### Parameters
 - User login details
 
-###Precondition
+### Precondition
 - The user has to has an existing account and be logged into that account
 
 ### Actors
 - User (Potential Property Buyer)
 
-###Reason
+### Reason
 -The user wants to login into their respective account
 
-###Scenario
+### Scenario
 -The user presses the ‘Login’ button.
 -The user enters their details.
 -If the details are correct the user is logged in
 
-###Postcondition
+### Postcondition
 -The user must be now logged into their account and be redirected to their respective home page.
 
 ##1.3 Logout
 
-###Parameters
+### Parameters
 - User login details
 
 ### Precondition
@@ -57,15 +57,15 @@
 ### Reason
 -The user wants to log out of their account.
 
-###Scenario
+### Scenario
 -User presses the logout button
 -User presses button to confirm
 -If the user confirms they are logged out
 
-###Postcondition
+### Postcondition
 -The user is redirected to the login page.
 
-##1.4Update profile details
+## 1.4 Update profile details
 
 ### Parameters
 -User login details
@@ -76,16 +76,81 @@
 ### Reason
 -User wants to change their login details
 
-###Scenario
+### Scenario
 -User clicks on change profile details
 -User enters new details
 -User presses button to save the details
 -If the user saves the details and the details are correct the users details are changed and is redirected to the homepage
 
-###Postcondition
+### Postcondition
 -The users details are changed
 
 # 2. Presentation
+## 2.1 View Properties: 
+### Parameters
+-  
+
+### Precondition
+- User has an account 
+
+### Actors
+- User (Potential Property Buyer)
+
+### Reason
+- Users want to go through available properties based on their preferences in search of a potential new property to buy.  
+
+### Scenario
+- User is logged in. 
+- Users preferences for a property have been set. 
+- Properties that match the user's preferences are displayed. 
+- User is able to view these properties. 
+
+### Postcondition
+- The user will be able to swipe through/view the properties that match what they are looking for. 
+
+## 2.2 Swipe Right
+### Parameters
+-  
+
+### Precondition
+- Properties are displayed on the user's homepage. 
+
+### Actors
+- User (Potential Property Buyer)
+
+### Reason
+- User sees a property they like and wishes to add the property to their liked properties.   
+
+### Scenario
+- User is looking through properties on their home page. 
+- User comes across a property they like.  
+- User swiped right on that property.
+- Property is added to user's liked properties in the database. 
+
+### Postcondition
+- Property will be displayed in the user's liked properties so they can look back at it.
+
+## 2.3 Swipe Left
+### Parameters
+-  
+
+### Precondition
+- Properties are displayed on the user's homepage. 
+
+### Actors
+- User (Potential Property Buyer)
+
+### Reason
+- User sees a property they dislike and wishes to dislike the property so they do not come across it again.   
+
+### Scenario
+- User is looking through properties on their home page. 
+- User comes across a property they dislike.  
+- User swipes left on that property.
+- Property is added to user's disliked properties in the database and so the user is not shown that property again. 
+
+### Postcondition
+- Property is added to user's disliked properties in the database and so the user is not shown that property again.
 
 # 3. Preferences 
 ## 3.1 Set Preferences

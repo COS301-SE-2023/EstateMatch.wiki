@@ -166,4 +166,50 @@
 - The property in the database is updated or removed
 
 # 5 Recommendation
+## 5.1 Recommended Properties based on Preferences
+
+### Parameters
+- Prefrences from the user profile
+
+### Precondition
+- Users need to have their prefences set in their profile
+- Users need to be logged in
+- Scraped properties need to be in the database 
+
+### Actors
+- User
+
+### Reason 
+- The properties that match the users prefrences need to displayed for the user on their content feed
+
+### Scenario
+- The user sets their prefrences and the properties being shown must include their prefrences
+
+### Postconditions
+- The properties matching the users prefrences will be shown in their content feed
+
+## 5.2 Recommended Properties based on AI image and metadata analysis
+
+### Parameters
+- Tags set by users to describe houses
+
+### Precondition
+- Users needs to have their tags set
+- Users needs to be logged in
+- Scraped properties need to be in the database 
+- AI needs to have analysed the images and set their tags for that property
+
+### Actors
+- User
+- AI
+
+### Reason 
+- The properties that match the users tags need to displayed for the user on their content feed
+
+### Scenario
+- The user sets their tags and the properties being shown must include the tags that describe the house
+
+### Postconditions
+- The properties matching the users tags will be shown in their content feed
+
 

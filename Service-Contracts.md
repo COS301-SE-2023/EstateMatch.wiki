@@ -36,7 +36,7 @@
 - User (Potential Property Buyer)
 
 ### Reason
-- Users want to add or update preferences to see for the specified real estate 
+- Users want to add or filter the preferences to see for the specified real estate 
 
 ### Scenario
 - The user sets the preferences
@@ -46,6 +46,28 @@
 
 ### Postcondition
 - The user will be able to view the specified real estate when swiping  
+
+## 3.1 Update Preferences
+### Parameters
+- User's liked and disliked properties
+
+### Precondition
+- User has preferences
+
+### Actors
+- User (Potential Property Buyer)
+
+### Reason
+- User want to see the the specified real estate based on the preference set
+
+### Scenario
+- The user likes or dislikes a property 
+- A request is sent to the API with the viewed property
+- If the viewed property is liked then return a confirmation back indicating the property is liked
+- If not, then return a confirmation back indicating the property is disliked
+
+### Postcondition
+- The user will be able to view the specified real estate when swiping and the filtering process becomes better  
 
 # 4. Property Data
 ## 4.1 Scrape Properties
@@ -91,7 +113,7 @@
 - The webscraper
 
 ### Reason
-- Properties that was retrieved by the scraper need to be stored so that the scraper do not have to scrape properties everytime
+- Properties that was retrieved by the scraper need to be stored so that the scraper do not have to scrape properties every time
 
 ### Scenario
 - New properties got scraped

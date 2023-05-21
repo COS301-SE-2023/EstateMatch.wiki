@@ -47,12 +47,12 @@
 ### Postcondition
 - The user will be able to view the specified real estate when swiping  
 
-## 3.1 Update Preferences
+## 3.2 Update Preferences
 ### Parameters
-- User's liked and disliked properties
+- User's liked OR disliked properties
 
 ### Precondition
-- User has preferences
+- User has logged in
 
 ### Actors
 - User (Potential Property Buyer)
@@ -69,6 +69,28 @@
 ### Postcondition
 - The user will be able to view the specified real estate when swiping and the filtering process becomes better  
 
+## 3.3 Manage Properties
+### Parameters
+- User's liked properties
+
+### Precondition
+- User has logged in
+
+### Actors
+- User (Potential Property Buyer)
+
+### Reason
+- User want to manage and view the liked properties 
+
+### Scenario
+- The user views the liked properties list 
+- The viewed property is now disliked and is removed from the liked properties list
+- A request is sent to the API with the viewed property
+- If the viewed property is disliked then return a confirmation back indicating the property is disliked
+- If not, then return a confirmation back indicating the property is still liked
+
+### Postcondition
+- The user will be able to view the specified real estate when swiping and the filtering process becomes better
 # 4. Property Data
 ## 4.1 Scrape Properties
 ### Parameters

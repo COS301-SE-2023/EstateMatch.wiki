@@ -15,6 +15,9 @@ TeamBlue will develop the system using Ionic with Angular for the frontend appli
 ### Purpose
 The purpose of this SRS document is to provide a clear and detailed description of the requirements for the EstateMatch application. It outlines the user characteristics/stories, functional and non-functional requirements, service contracts, class diagram, designs, architectural requirements and constraints of the application to ensure a common understanding among all stakeholders. The SRS serves as a foundation for the development team, aiding in the design, implementation, and testing phases of the application development life cycle.
 
+### Constraints
+None 
+
 # User Characteristics
 EstateMatch only have one type of user, potential property buyer. The potential property buyer is the user of the system.
 

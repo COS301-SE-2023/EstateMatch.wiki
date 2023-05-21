@@ -1,40 +1,43 @@
 # Functional Requirements
 
 ### User Registration and Authentication:
-Users should be able to create an account and provide necessary details.
-User authentication should be implemented to ensure secure access.
+* Users should be able to create an account and provide necessary details.
+* User authentication should be implemented to ensure secure access.
 
 ### User Profile:
-Users should be able to create and manage their profiles.
-Profiles should include relevant information about the user's preferences, such as desired property features, location, budget, etc.
+* Users should be able to create and manage their profiles.
+* Profiles should include relevant information about the user's preferences, such as desired property features, location, budget, etc.
 
 ### Property Listings:
-The app should provide a comprehensive and up-to-date list of available properties.
-Each property listing should include details such as description, location, price, images, and other relevant information.
-Scrape multiple property websites (minimum two) for the listings you will display to users
+* The app should provide a comprehensive and up-to-date list of available properties.
+* Each property listing should include details such as description, location, price, images, and other relevant information.
+* Scrape multiple property websites (minimum two) for the listings that will be displayed to users
 
 ### Swiping and Matching:
-Users should be able to swipe through property listings in a Tinder-like interface.
-The app should use AI algorithms to filter and match properties based on user preferences.
-Swiping right indicates interest in a property, while swiping left dismisses it.
+* Users should be able to swipe through property listings in a Tinder-like interface.
+* The app should use AI algorithms to filter and match properties based on user preferences.
+* Swiping right indicates interest in a property, while swiping left dismisses it.
 
 ### Filtering and Sorting:
-Users should be able to apply filters to narrow down property search results.
-Filters may include keywords, location, price range, property type, amenities, etc.
-Sorting options should be available to order the property listings based on relevance, price, date, etc.
-Use AI to determine user preferences through image and metadata analysis, and then use that information to filter properties displayed by cards
+* Users should be able to apply filters to narrow down property search results.
+* Filters may include keywords, location, price range, property type, amenities, etc.
+* Sorting options should be available to order the property listings based on relevance, price, date, etc.
+* Use AI to determine user preferences through image and metadata analysis, and then use that information to filter properties displayed by cards
 
 ### Property Details:
-Users should be able to view detailed information about a property of interest.
-Property details should include all relevant information necessary for decision-making, such as property size, rooms, amenities, nearby facilities, etc.
+* Users should be able to view detailed information about a property of interest.
+* Property details should include all relevant information necessary for decision-making, such as property size, rooms, amenities, nearby facilities, etc.
 
 ### Saved Properties and Favorites:
-A liked feature should be available to easily access previously liked properties.
+* A liked feature should be available to easily access previously liked properties.
 
-### Notifications and Alerts:
-Users should receive notifications and alerts about new properties that match their preferences.
-Notifications can include updates on liked properties, price changes, and new listings in preferred locations.
+### Map of the Properties
+* View all properties on a map with their details displayed when you hover over it.
+* Navigate into properties from the map.
+* Show points of interest on the map near listed homes, such as schools, shopping centres, petrol stations
 
+### Scores of Properties
+* Calculate a neighbourhood score based on proximity to local hotspots such as a school, shopping centre, hospital, park/beach etc.
 
 # Non-Functional Requirements
 ### Performance

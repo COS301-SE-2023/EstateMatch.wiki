@@ -15,6 +15,7 @@ The following subsystems were identified for the EstateMatch Application.
 - Scrape properties
 - Store property information
 - Retrieve property information
+- Update property
 
 ### Recommendation Subsystem
 - Sort recommended properties based on user preferences and AI algorithms

@@ -68,11 +68,11 @@
 * EstateMatch should respect user privacy and comply with relevant data protection regulations. It should clearly communicate its privacy policy to users, obtain consent for data collection and usage.
 
 # Technology Requirements
-###Frontend
+### Frontend
 * Ionic
 
-###Backend
+### Backend
 * NestJS
 
-###Database
+### Database
 * MongoDB

@@ -1,5 +1,4 @@
 # 1. Authentication and User Management
-# 1. Authentication and User Management
 ## 1.1 Register
 
 ### Parameters

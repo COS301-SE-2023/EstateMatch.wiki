@@ -1,4 +1,26 @@
 # 1. Authentication and User Management
+## 1.1 Authentication
+### Parameters
+- User login details
+
+### Precondition
+- User already created account
+- OR Users first time using the app
+
+### Actors
+- User (Potential Property Buyer)
+
+### Reason
+- Users want to keep their information secure
+
+### Scenario
+- The user log on to the app
+- A request is sent to the API with the users login details
+- If the login details are correct the user is authenticated and logged in
+- If not, the user will be informed that login details are incorrect
+
+### Postcondition
+- The user will be logged in
 
 # 2. Presentation
 

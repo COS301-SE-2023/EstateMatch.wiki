@@ -24,7 +24,7 @@
 ### Postcondition
 - The user will be redirected to the front page of the website, now logged into their account.
 
-##1.2 Login
+## 1.2 Login
 
 ### Parameters
 - User login details
@@ -46,7 +46,7 @@
 ### Postcondition
 -The user must be now logged into their account and be redirected to their respective home page.
 
-##1.3 Logout
+## 1.3 Logout
 
 ### Parameters
 - User login details
@@ -88,7 +88,7 @@
 # 2. Presentation
 ## 2.1 View Properties: 
 ### Parameters
--  
+-  User's preferences. 
 
 ### Precondition
 - User has an account 
@@ -110,7 +110,7 @@
 
 ## 2.2 Swipe Right
 ### Parameters
--  
+-  User's preferences to display certain properties. 
 
 ### Precondition
 - Properties are displayed on the user's homepage. 
@@ -132,7 +132,7 @@
 
 ## 2.3 Swipe Left
 ### Parameters
--  
+-  User's preferences to display certain properties
 
 ### Precondition
 - Properties are displayed on the user's homepage. 

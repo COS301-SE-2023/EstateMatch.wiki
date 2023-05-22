@@ -117,10 +117,16 @@ One or more of the following. This will be the new values
 
 ## 2.2 Swipe Right
 ### Parameters
--  User's preferences to display certain properties. 
+- Username
+- Address
+- Price
+- Bedrooms
+- Bathrooms
+- Garages
+- Amenities
 
 ### Precondition
-- Properties are displayed on the user's homepage. 
+- Property database not empty and user must be logged in. 
 
 ### Actors
 - User (Potential Property Buyer)
@@ -139,10 +145,16 @@ One or more of the following. This will be the new values
 
 ## 2.3 Swipe Left
 ### Parameters
--  User's preferences to display certain properties
+- Username
+- Address
+- Price
+- Bedrooms
+- Bathrooms
+- Garages
+- Amenities
 
 ### Precondition
-- Properties are displayed on the user's homepage. 
+- Property database not empty and user must be logged in. 
 
 ### Actors
 - User (Potential Property Buyer)

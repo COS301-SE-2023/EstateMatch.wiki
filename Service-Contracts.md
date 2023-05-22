@@ -71,22 +71,26 @@
 ## 1.4 Update profile details
 
 ### Parameters
--User login details
+One or more of the following. This will be the new values
+- FirstName
+- LastName
+- Username
+- Email
 
 ### Precondition
--The user must be logged in
+- The user must be logged in
 
 ### Reason
--User wants to change their login details
+- User wants to change their profile details
 
 ### Scenario
--User clicks on change profile details
--User enters new details
--User presses button to save the details
--If the user saves the details and the details are correct the users details are changed and is redirected to the homepage
+- User clicks on change profile details
+- User enters new details
+- User presses button to save the details
+- If the user saves the details and the details are correct the users details are changed and is redirected to the homepage
 
 ### Postcondition
--The users details are changed
+- The users details are changed
 
 # 2. Presentation
 ## 2.1 View Properties: 

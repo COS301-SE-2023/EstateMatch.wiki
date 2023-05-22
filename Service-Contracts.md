@@ -2,11 +2,14 @@
 ## 1.1 Register
 
 ### Parameters
-- User login details
+- Username
+- Email
+- FirstName
+- LastName
+- Password
 
 ### Precondition
 - The user is on the Registration page
-
 
 ### Actors
 - User (Potential Property Buyer)
@@ -26,7 +29,8 @@
 ## 1.2 Login
 
 ### Parameters
-- User login details
+- username
+- password
 
 ### Precondition
 - The user has to has an existing account and be logged into that account
@@ -35,34 +39,34 @@
 - User (Potential Property Buyer)
 
 ### Reason
--The user wants to login into their respective account
+- The user wants to login into their respective account
 
 ### Scenario
--The user presses the ‘Login’ button.
--The user enters their details.
--If the details are correct the user is logged in
+- The user presses the ‘Login’ button.
+- The user enters their details.
+- If the details are correct the user is logged in
 
 ### Postcondition
--The user must be now logged into their account and be redirected to their respective home page.
+- The user must be now logged into their account and be redirected to their respective home page.
 
 ## 1.3 Logout
 
 ### Parameters
-- User login details
+- None
 
 ### Precondition
--The user must be currently logged into their account.
+- The user must be currently logged into their account.
 
 ### Reason
--The user wants to log out of their account.
+- The user wants to log out of their account.
 
 ### Scenario
--User presses the logout button
--User presses button to confirm
--If the user confirms they are logged out
+- User presses the logout button
+- User presses button to confirm
+- If the user confirms they are logged out
 
 ### Postcondition
--The user is redirected to the login page.
+- The user is redirected to the login page.
 
 ## 1.4 Update profile details
 

@@ -1,11 +1,11 @@
 # Indentation and Formatting
 * Identation of 4 spaces
-* Place opening braces on the same line of the corresponidn construct
-* Single qotes for string literals
+* Place opening braces on the same line of the corresponding construct
+* Single quotes for string literals
 
 # Type Annotations
 * Anotate variable types whenever possible
-* Use meaningful tpe names that convey their purpose
+* Use meaningful type names that convey their purpose
 
 # Imports and Modules
 * Group and order import statements following a logical structure

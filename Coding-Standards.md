@@ -1,5 +1,5 @@
 # Indentation and Formatting
-* Identation of 4 spaces
+* Indentation of 4 spaces
 * Place opening braces on the same line of the corresponding construct
 * Single quotes for string literals
 

@@ -15,14 +15,19 @@
 
 ### Swiping and Matching:
 * Users should be able to swipe through property listings in a Tinder-like interface.
-* The app should use AI algorithms to filter and match properties based on user preferences.
-* Swiping right indicates interest in a property, while swiping left dismisses it.
+* The app should use AI algorithms to filter properties 
+* The app should use AI algorithms to match properties based on user preferences.
+* Swiping right indicates interest in a property
+* Swiping left dismisses the property.
+
 
 ### Filtering and Sorting:
 * Users should be able to apply filters to narrow down property search results.
 * Filters may include keywords, location, price range, property type, amenities, etc.
 * Sorting options should be available to order the property listings based on relevance, price, date, etc.
-* Use AI to determine user preferences through image and metadata analysis, and then use that information to filter properties displayed by cards
+* Use AI to determine user preferences through image and metadata analysis
+* Use that information gathered by the AI to filter properties displayed by cards
+
 
 ### Property Details:
 * Users should be able to view detailed information about a property of interest.
@@ -81,4 +86,4 @@
 * Tensorflow
 
 ### Webscraper
-* Scrapy
+* Puppeteer
